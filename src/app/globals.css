@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-midnight: #090e21;
+  --bg-surface: rgba(18, 25, 54, 0.72);
+  --border-astral: rgba(196, 181, 253, 0.16);
+  --text-cream: #faf5ee;
+  --text-mist: #c7cde8;
+  --accent-lavender: #c4b5fd;
+  --accent-gold: #e5c17b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background-color: #090e21;
+  color: #faf5ee;
+  min-height: 100%;
+  overflow-x: hidden;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(11, 16, 38, 0.5);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(196, 181, 253, 0.24);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(229, 193, 123, 0.36);
+}
+
+.astral-panel {
+  background: linear-gradient(155deg, rgba(22, 30, 64, 0.78), rgba(12, 17, 40, 0.86));
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(196, 181, 253, 0.16);
+  box-shadow: 0 18px 48px -18px rgba(4, 7, 20, 0.85), inset 0 1px 0 rgba(250, 245, 238, 0.06);
+}
+
+.astral-input {
+  background: rgba(10, 14, 33, 0.72);
+  border: 1px solid rgba(196, 181, 253, 0.22);
+  color: #faf5ee;
+  transition: border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.astral-input:focus {
+  outline: none;
+  border-color: rgba(229, 193, 123, 0.65);
+  box-shadow: 0 0 0 3px rgba(196, 181, 253, 0.12);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
